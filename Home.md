@@ -4,8 +4,9 @@ Please find useful write-ups here.
 
 For beginners:
 
-(The Rooting Guide)[https://github.com/HappyZ/dpt-tools/wiki/The-Ultimate-Rooting-Guide]
+1. [The Rooting Guide](https://github.com/HappyZ/dpt-tools/wiki/The-Ultimate-Rooting-Guide)
 
 
 For advanced tech savvy:
 
+1. 
