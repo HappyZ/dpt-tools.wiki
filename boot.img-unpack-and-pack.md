@@ -1,5 +1,7 @@
 Just a log to add adbd
 
+Check [this repo](https://github.com/HappyZ/dpt-boot-img/tree/1.4.01.16100-mod/) for detailed mod.
+
 # Prepare
 
 Obtain `https://github.com/osm0sis/mkbootimg` and make.
