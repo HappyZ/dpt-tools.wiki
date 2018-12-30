@@ -9,4 +9,5 @@ For beginners:
 
 For advanced tech savvy:
 
-1. 
+1. [Packing & Unpacking boot.img](https://github.com/HappyZ/dpt-tools/wiki/boot.img-unpack-and-pack)
+2. [Getting into diagnosis mode via terminal](https://github.com/HappyZ/dpt-tools/wiki/diagnosis-mode-in-terminal)
