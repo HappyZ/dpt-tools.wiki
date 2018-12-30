@@ -5,7 +5,7 @@ Please find useful write-ups here.
 For beginners:
 
 1. [The Rooting Guide](https://github.com/HappyZ/dpt-tools/wiki/The-Ultimate-Rooting-Guide)
-
+2. [DIY Launcher App, ADB Tricks](https://github.com/HappyZ/dpt-tools/wiki/ADB-Tricks,-DIY-Launcher-App)
 
 For advanced tech savvy:
 
