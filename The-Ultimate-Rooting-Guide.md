@@ -77,7 +77,7 @@ If you want to install customized apps on your own, proceed. Otherwise you can s
 
 Make sure your system version is `1.4.01.16100` (for RP1) or `1.4.02.09061` (for CP1). If not, wait for corresponding modifications out.
 
-You will need to modify your Android boot partition.
+You will need to modify your Android boot partition. Flashing the modded boot.img will disable the DPA connection via USB cable (but wireless still works with DPA).
 
 ***Method 1: The Easy Way***
 
