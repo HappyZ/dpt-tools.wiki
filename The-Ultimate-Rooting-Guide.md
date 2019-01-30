@@ -128,4 +128,4 @@ It will display bars on the top left of the screen, indicating count downs. Once
 
 So in any case if you have a malformed PKG, you will have a way to bypass the update.
 
-It does not modify anything else in the diagnosis mode. So if you have a malformed PKG that modifies the system files in diagnosis mode, this method will not work. In any case this happens, if you have the Android part of the system working (you can boot into it), then you will still be able to recover the diagnosis mode.
+It does not modify anything else in the diagnosis mode. So if you have a malformed PKG that modifies the system files in diagnosis mode, this method will not work. 
