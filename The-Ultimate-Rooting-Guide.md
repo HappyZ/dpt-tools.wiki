@@ -81,7 +81,9 @@ You will need to modify your Android boot partition. Flashing the modded `boot.i
 
 ***Method 1: The Easy Way***
 
-TODO.
+Download `FwUpdater.pkg` from this [example](https://github.com/HappyZ/dpt-tools/tree/master/fw_updater_packer_unpacker/pkg_example/flashable_mod_boot_img).
+
+Boot into normal system, use `fw` in the tool to update. After update, it will say `update failure`, but it is actually successfully applied.
 
 ***Method 2: The Hard Way***
 
@@ -113,3 +115,17 @@ Finally, type `reboot &` and close the tool by pressing `Ctrl +C` or type `exit`
 If everything goes right, it will boot up. And you can run `adb devices` on your computer to see if your DPT appears.
 
 After then, you can do `adb shell` and then type `su` to verify if you have obtained the sudo access. You can now use `adb install` to install any packages. However, it does appear that all third party apps have super small font. 
+
+# Current `develop` Branch Features
+
+It is a beta testing branch. It has been fully tested on my DPT-RP1 with Mac OS.
+
+### Prevent permanent brick
+Apply `patch-updater-bash` from script under `develop` branch in diagnosis mode.
+
+It prevents bricks by detecting if you have pressed physical HOME button before PKG updating (3 seconds). 
+It will display bars on the top left of the screen, indicating count downs. Once detected, it will directly go into the diagnosis mode.
+
+So in any case if you have a malformed PKG, you will have a way to bypass the update.
+
+It does not modify anything else in the diagnosis mode. So if you have a malformed PKG that modifies the system files in diagnosis mode, this method will not work. In any case this happens, if you have the Android part of the system working (you can boot into it), then you will still be able to recover the diagnosis mode.
