@@ -73,6 +73,6 @@ Launch KOReader, tap the topmost part of the screen to invoke the setup menu.
 
 ![Setup > Screen > Screen DPI](https://user-images.githubusercontent.com/45836108/52120461-5c0ee100-2657-11e9-9fe3-773e37284eff.png)
 
-3. When first open a PDF file, the default view mode is `scroll`, switch it to `page'.
+3. When open a PDF file for the first time, the default view mode is `scroll`, switch it to `page`.
 
 ![View mode](https://user-images.githubusercontent.com/45836108/52121525-dee56b00-265a-11e9-9fb8-2042a7ee6793.png)
