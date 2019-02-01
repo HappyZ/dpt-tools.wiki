@@ -1,0 +1,67 @@
+# Introduction
+[KOReader](https://github.com/koreader/koreader) is a document viewer application, originally created for Kindle e-ink readers. It currently runs on Kindle, Kobo, PocketBook, Ubuntu Touch and Android devices. The supported document formats include PDF, DjVu, CBT, CBZ, ePub, fb2, mobi, doc, chm and plain text.
+
+# Download and Install
+The version v2019.01.1 and previous ones have an problem on refreshing DPT-RP1's screen. It has been fixed in a nightly-build version. Click [this link](http://build.koreader.rocks/download/nightly/v2019.01.1-3-gab09ded_2019-01-11/koreader-android-arm-linux-androideabi-v2019.01.1-3-gab09ded_2019-01-11.apk) to download the apk. Any newer version should work well too.
+
+Make sure adb deamon running on your DPT-RP1, connect it to your computer through USB. run 
+```
+adb install -r koreader-android-arm-linux-androideabi-v2019.01.1-3-gab09ded_2019-01-11.apk
+```
+The output should be like this:
+```
+koreader-android-arm-linux-androideabi...d. 5.6 MB/s (31220939 bytes in 5.289s)
+	pkg: /data/local/tmp/koreader-android-arm-linux-androideabi-v2019.01.1-3-gab09ded_2019-01-11.apk
+Success
+```
+
+# Modify DPT-RP1 Launcher
+Refer to [DIY Launcher App, ADB Tricks](https://github.com/HappyZ/dpt-tools/wiki/ADB-Tricks,-DIY-Launcher-App) about DPT-RP1 launcher. Here are the steps specific to KOReader.
+
+Re-mount your system to be writable (requiring sudo), and then use `NoteCreator` as a template:
+
+```
+> adb shell
+$ su
+# mount -o rw,remount /system
+# cd /etc/dp_extensions
+# cp -R NoteCreator KOReader
+# cd KOReader
+```
+
+Then we need to change the filenames:
+```
+# for xml in NoteCreator_*.xml; do mv ${xml} KOReader_${xml#NoteCreator_}; done
+# mv ic_homemenu_createnote.png ic_homemenu_koreader.png
+```
+
+Finally, we need to edit each file (use `busybox vi file/path/filename`):
+1. Edit the file KOReader_extension.xml:
+```
+<?xml version="1.0" encoding="utf-8"?>
+
+<Application name="NoteCreator" type="System" version="2">
+    <LauncherEntry name="KOReader" category="Launcher" uri="intent:#Intent;launchFlags=0x10000000;component=org.koreader.launcher/.MainActivity;end" string="STR_ICONMENU_1005" icon="ic_homemenu_koreader.png" order="999"/>
+</Application>
+```
+2. Edit each `KOReader_strings-****.xml`:
+```
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <string name="STR_ICONMENU_9999">KOReader</string>
+</resources>
+```
+3. You can upload a different png for icon `ic_homemenu_koreader.png` (must be 220x120 size)
+4. Make sure the files under `KOReader` are all permission `0644` (`ls -la /etc/dp_extensions/KOReader/*` and `chmod 0644 /etc/dp_extensions/KOReader/*`).
+5. Remove the database (cache) from the Extension Manager and allow it to rebuid the database:
+```
+# cd /data/system
+# mv ExtMgr.db ExtMgr.db_bak
+# mv ExtMgr.db-journal ExtMgr.db-journal_bak
+```
+6. Reboot
+
+# Adjust KOReader for DPT-RP1
+Launch KOReader, tap the topmost part of the screen to invoke the setup menu.
+1. Select the `Screen` item, make sure `Color rendering` not selected and `Keep screen on` selected.
+2. Select the `Screen > Screen DPI`, hold the `Custom DPI` item and set it to 200.
