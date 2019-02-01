@@ -64,4 +64,9 @@ Finally, we need to edit each file (use `busybox vi file/path/filename`):
 # Adjust KOReader for DPT-RP1
 Launch KOReader, tap the topmost part of the screen to invoke the setup menu.
 1. Select the `Screen` item, make sure `Color rendering` not selected and `Keep screen on` selected.
+
+![Setup > Screen](https://user-images.githubusercontent.com/45836108/52120461-5c0ee100-2657-11e9-9fe3-773e37284eff.png)
+
 2. Select the `Screen > Screen DPI`, hold the `Custom DPI` item and set it to 200.
+
+![Setup > Screen > Screen DPI](https://user-images.githubusercontent.com/45836108/52120481-65984900-2657-11e9-8725-590d8e7b40c4.png)
