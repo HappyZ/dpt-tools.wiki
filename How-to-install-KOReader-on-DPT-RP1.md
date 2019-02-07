@@ -41,7 +41,7 @@ Finally, we need to edit each file (use `busybox vi file/path/filename`):
 <?xml version="1.0" encoding="utf-8"?>
 
 <Application name="NoteCreator" type="System" version="2">
-    <LauncherEntry name="KOReader" category="Launcher" uri="intent:#Intent;launchFlags=0x10000000;component=org.koreader.launcher/.MainActivity;end" string="STR_ICONMENU_1005" icon="ic_homemenu_koreader.png" order="999"/>
+    <LauncherEntry name="KOReader" category="Launcher" uri="intent:#Intent;launchFlags=0x10000000;component=org.koreader.launcher/.MainActivity;end" string="STR_ICONMENU_9999" icon="ic_homemenu_koreader.png" order="999"/>
 </Application>
 ```
 2. Edit each `KOReader_strings-****.xml`:
