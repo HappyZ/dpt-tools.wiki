@@ -1,7 +1,7 @@
 
 # Assumption
 
-You have applied `patch-updater-bash` from script in diagnosis mode.
+You have applied `patch-updater-bash` from script in diagnosis mode (new script after 02/09/2019, you can re-patch it if you haven't done so).
 
 Brick condition:
 * when you flashed PKG and cannot get into normal system
