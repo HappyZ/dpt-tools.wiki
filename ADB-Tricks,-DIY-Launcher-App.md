@@ -24,6 +24,8 @@ If you saw error dialog `Unfortunately, the iWnn IME keyboard has stopped`, this
 
 ### Launcher app
 
+**Note:** I suggest to install a very basic app list APK and only include that in this Launcher. 
+
 DPT Launcher is funny. It uses `ExtensionManagerService` that scans through `/etc/dp_extensions`. Ideally we shall have an automated tool to add/remove icons (not a plan), but for now, a commandline approach is the following:
 
 Re-mount your system to be writable (requiring sudo), and then use `NoteCreator` as a template:
