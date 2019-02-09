@@ -18,4 +18,6 @@ It does not modify anything else in the diagnosis mode. So if you have a PKG tha
 
 # Skip PKG update
 
-It allows to change your mind before the update is been applied. If you pressed POWER button before PKG updating (3 seconds, use bar displays as hint), it will remove the uploaded PKG file and boot directly into normal systems.
+It allows to change your mind before the update is been applied. 
+
+If you pressed POWER button before PKG updating (3 seconds, use bar displays as hint), it will remove the uploaded PKG file and boot directly into normal systems.
