@@ -2,7 +2,7 @@
 [KOReader](https://github.com/koreader/koreader) is a document viewer application, originally created for Kindle e-ink readers. It currently runs on Kindle, Kobo, PocketBook, Ubuntu Touch and Android devices. The supported document formats include PDF, DjVu, CBT, CBZ, ePub, fb2, mobi, doc, chm and plain text.
 
 # Download and Install
-The version v2019.01.1 and previous ones have an problem on refreshing DPT-RP1's screen. It has been fixed in a nightly-build version. Click [this link](http://build.koreader.rocks/download/nightly/v2019.01.1-3-gab09ded_2019-01-11/koreader-android-arm-linux-androideabi-v2019.01.1-3-gab09ded_2019-01-11.apk) to download the apk. Any newer version should work well too.
+Check [this link](https://github.com/koreader/koreader/releases) and find the latest apk (must be newer than v2019.01.1). Nightly build like [this one](http://build.koreader.rocks/download/nightly/v2019.01.1-3-gab09ded_2019-01-11/koreader-android-arm-linux-androideabi-v2019.01.1-3-gab09ded_2019-01-11.apk) or newer versions would also work.
 
 Make sure adb deamon running on your DPT-RP1, connect it to your computer through USB. run 
 ```
