@@ -1,4 +1,4 @@
-Here is a list of PKGs you can flash made by me. Unless specified, all PKGs here can be flashed multiple times, and after flashing, you will receive a note saying failed, but all are applied.
+Here is a list of PKGs you can flash made by me. Unless specified, all PKGs here can be flashed multiple times, and after flashing, you will receive a note saying failed, but they are actually applied.
 
 # Prerequisite
 
