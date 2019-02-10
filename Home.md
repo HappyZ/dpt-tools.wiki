@@ -7,6 +7,7 @@ For beginners:
 1. [The Rooting Guide](https://github.com/HappyZ/dpt-tools/wiki/The-Ultimate-Rooting-Guide)
 2. [How to install KOReader on DPT-RP1](https://github.com/HappyZ/dpt-tools/wiki/How-to-install-KOReader-on-DPT-RP1)
 3. [DIY Launcher App, ADB Tricks](https://github.com/HappyZ/dpt-tools/wiki/ADB-Tricks,-DIY-Launcher-App)
+4. [PKGs I Made](https://github.com/HappyZ/dpt-tools/wiki/PKGs-I-Made)
 
 For advanced tech savvy:
 
