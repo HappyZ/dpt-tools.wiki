@@ -12,3 +12,8 @@ Here is a list of PKGs you can flash made by me. Unless specified, all PKGs here
 Enabled ADB. Suitable for `1.4.01.16100` (for RP1) or `1.4.02.09061` (for CP1).
 2. [Root in Android](https://github.com/HappyZ/dpt-tools/blob/master/fw_updater_packer_unpacker/pkg_example/flashable_supersu/). Install SuperSU (no APK, binary executables only).
 3. [Bluetooth HID](https://github.com/HappyZ/dpt-tools/tree/master/fw_updater_packer_unpacker/pkg_example/flashable_bluetooth_hid). Enable Bluetooth HID so you can connect to keyboard input via bluetooth. However, this will disable Bluetooth connections through DPA. 
+
+# Officials
+These are the official PKGs except I disabled the version check so you can flash any you like. Just make sure you are flashing the right PKG for your device model.
+1. [Official CP1 v1.4.02.09061](https://mega.nz/#F!qexz1QwL!mRBd10n6xFtqeLnE18q5qg). It is >200MB, so I am sharing it on the MEGA drive.
+2. [Official RP1 v1.4.01.16100](https://mega.nz/#F!iSgT2YjR!MRneJGc8z0ouaMi0bHV0Lw). It is >200MB, so I am sharing it on the MEGA drive.
