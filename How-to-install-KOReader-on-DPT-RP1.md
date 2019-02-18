@@ -53,7 +53,7 @@ Finally, we need to edit each file (use `busybox vi file/path/filename`):
 ```
 3. You can upload a different png for icon `ic_homemenu_koreader.png` (must be 220x120 size)
 4. Make sure the files under `KOReader` are all permission `0644` (`ls -la /etc/dp_extensions/KOReader/*` and `chmod 0644 /etc/dp_extensions/KOReader/*`).
-5. Remove the database (cache) from the Extension Manager and allow it to rebuid the database:
+5. (do so only if you reboot and applauncher crashed:) Remove the database (cache) from the Extension Manager and allow it to rebuild the database:
 ```
 # cd /data/system
 # mv ExtMgr.db ExtMgr.db_bak
