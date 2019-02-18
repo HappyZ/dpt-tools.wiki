@@ -4,6 +4,10 @@ Here is a list of PKGs you can flash made by me. Unless specified, all PKGs here
 
 `patch-updater-bash` has been performed in diagnosis mode (version after 02/09/2019).
 
+# Installation
+
+Just download a PKG and use `fw` in the `dpt-tools.py` (DPT in normal boot up)
+
 
 # List
 
