@@ -26,6 +26,8 @@ If you saw error dialog `Unfortunately, the iWnn IME keyboard has stopped`, this
 
 **Note:** I suggest to install a very basic app manager and only include that in this Launcher, so you do not need to touch this any more later. 
 
+**Note2:** A fair number of people has reported they encountered errors while they modify these. I suggest if you do not fully understand the following, do not attempt to do these. Later I will release a flash-able PKG with a basic app manager.
+
 DPT Launcher is funny. It uses `ExtensionManagerService` that scans through `/etc/dp_extensions`. Ideally we shall have an automated tool to add/remove icons (not a plan), but for now, a commandline approach is the following:
 
 Re-mount your system to be writable (requiring sudo), and then use `NoteCreator` as a template:
