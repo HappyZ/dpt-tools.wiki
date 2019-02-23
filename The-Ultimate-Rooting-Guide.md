@@ -90,6 +90,7 @@ cp python_api/assets/adbkey ~/.android/adbkey
 adb kill-server
 adb devices
 ```
+(Windows should do similar thing but at `C:\Users\<user profile>\.android\`)
 
 ### 0x6 Obtain Android Root Access (Optional, Subject to Change)
 
