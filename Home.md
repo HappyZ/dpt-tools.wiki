@@ -11,6 +11,7 @@ For beginners:
 
 For advanced tech savvy:
 
-1. [Packing & Unpacking boot.img](https://github.com/HappyZ/dpt-tools/wiki/boot.img-unpack-and-pack)
-2. [Getting into diagnosis mode via terminal](https://github.com/HappyZ/dpt-tools/wiki/diagnosis-mode-in-terminal)
-3. [Un-brick and or skip the uploaded PKG](https://github.com/HappyZ/dpt-tools/wiki/Unbrick-and-or-Skip-Uploaded-PKG)
+1. [Customize Standby Image](https://github.com/HappyZ/dpt-tools/wiki/Modifying-the-standby-screen-image) thanks to @tacosundae
+2. [Packing & Unpacking boot.img](https://github.com/HappyZ/dpt-tools/wiki/boot.img-unpack-and-pack)
+3. [Getting into diagnosis mode via terminal](https://github.com/HappyZ/dpt-tools/wiki/diagnosis-mode-in-terminal)
+4. [Un-brick and or skip the uploaded PKG](https://github.com/HappyZ/dpt-tools/wiki/Unbrick-and-or-Skip-Uploaded-PKG)
