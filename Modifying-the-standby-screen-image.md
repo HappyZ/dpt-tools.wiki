@@ -6,24 +6,43 @@ Easy mode is to just replace /res/drawable-mdpi-v4/img_digitalpaper_stamp.png in
 
 Step by step:
 - Pull the apk from the device through adb.
+
   `adb pull /system/framework/framework-res.apk`
+
 - Decode the apk with apktool.
+
   `apktool decode framework-res.apk`
+
 - Make whatever modification you intend to the resources mentioned above.
+
   `cp ~/new-image.png framework-res/res/drawable-mdpi-v4/img_digitalpaper_stamp.png`
+
 - Rebuild the apk with apktool keeping the original signature and manifest.
+
   `apktool build --copy-original framework-res`
+
 - Push the rebuilt apk to a location on the device that happy's adbd has write permission to.
+
   `adb push framework-res/dist/framework-res.apk /storage/sdcard0`
+
 - Remount the system partition read-write.
+
   `adb shell su -c "mount -o rw,remount /system"`
+
 - Backup the original for easy fix if things go wrong.
+
   `adb shell su -c "cp -p /system/framework/framework-res.apk /system/framework/framework-res.apk.bak"`
+
 - Move the new apk into place.
+
   `adb shell su -c "mv /storage/sdcard0/framework-res.apk /system/framework/framework-res.apk"`
+
 - Fixup the ownership and permissions
+
   `adb shell su -c "chown root:root /system/framework/framework-res.apk"`
+
   `adb shell su -c "chmod 0644 /system/framework/framework-res.apk"`
+
 - Finally reboot the device
 
 If all went well your modifications should be visible after the device reboots. 
