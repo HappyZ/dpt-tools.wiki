@@ -2,6 +2,12 @@
 
 This guide provides basic rooting procedure in details. If you are new, this is the right place to start.
 
+# Heads Up!
+
+Given the status of people reporting bricks due to mistakes and errors they made throughout the hacking process, I **discourage** people to do the following before I release the next **single** PKG version, including all basic features - diagnosis enabled, adb enabled, rooted (su + superuser.apk). 
+
+This is an expensive device to play with. If you do not have warranty, and really want to hack it without waiting, then please read every step and perform every step CAREFULLY. 
+
 # Requirements
 
 ### Software
