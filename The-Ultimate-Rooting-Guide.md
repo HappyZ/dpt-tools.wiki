@@ -8,6 +8,8 @@ Given the status of people reporting bricks due to mistakes and errors they made
 
 This is an expensive device to play with. If you do not have warranty, and really want to hack it without waiting, then please read every step and perform every step CAREFULLY. 
 
+Chinese translation: 由于很多人在破解的过程中有这样那样的不小心，弄错一些步骤，我强烈**不推荐**你现在尝试下面的步骤。我将在之后分享一个**单独的**PKG可以直刷的包（无需先破解），包含破解+ADB+ROOT。请记住，DPT是一个并不便宜的大玩具。如果你没有保修，但是又非常非常想先破解（不等我下次更新），那么请你仔细阅读并小心谨慎得完成下面每一步。
+
 # Requirements
 
 ### Software
