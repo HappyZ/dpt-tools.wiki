@@ -62,6 +62,8 @@ Once success, do NOT re-run this. If it fails at the first part, re-run and answ
 
 To enter diagnosis mode, type `diagnosis` and follow the instructions. 
 
+(for Windows users, enter `COMx`, `x` as integer, based on your serial port)
+
 If tool exited by accident, directly use:
 ```
 python dpt-tools.py --diagnosis
