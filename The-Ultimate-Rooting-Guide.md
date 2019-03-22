@@ -43,7 +43,7 @@ Then you will enter the interactive shell mode.
 ### 0x2 Get Diagnosis Mode and Patch Updater Script
 
 Download [this PKG from this example](https://github.com/HappyZ/dpt-tools/blob/master/fw_updater_packer_by_shankerzhiwu/pkg_example/hack_basics/fw.pkg).
-This PKG does three things: changing diagnosis password, enabling diagnosis mode without OTG cable, and patch the updater script.
+This PKG does three things: changing diagnosis password, enabling diagnosis mode without OTG cable, and patch the updater script. Unlike previous versions, this PKG you can flash as many times as you wanted, though not really necessary.
 
 In the interactive shell, type `fw` and press Enter key.
 
