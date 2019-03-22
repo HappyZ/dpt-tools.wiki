@@ -2,14 +2,6 @@
 
 This guide provides basic rooting procedure in details. If you are new, this is the right place to start.
 
-# Heads Up!
-
-Given the status of people reporting bricks due to mistakes and errors they made throughout the hacking process, I **discourage** people to do the following before I release the next **single** PKG version, including all basic features - diagnosis enabled, adb enabled, rooted (su + superuser.apk). 
-
-This is an expensive device to play with. If you do not have warranty, and really want to hack it without waiting, then please read every step and perform every step CAREFULLY. 
-
-Chinese translation: 由于很多人在破解的过程中有这样那样的不小心，弄错一些步骤，我强烈**不推荐**你现在尝试下面的步骤。我将在之后分享一个**单独的**PKG可以直刷的包（无需先破解），包含破解+ADB+ROOT。请记住，DPT是一个并不便宜的大玩具。如果你没有保修，但是又非常非常想先破解（不等我下次更新），那么请你仔细阅读并小心谨慎得完成下面每一步。
-
 # Requirements
 
 ### Software
@@ -48,42 +40,26 @@ Please refer to [janten's dpt-rp1-py](https://github.com/janten/dpt-rp1-py) on h
 
 Then you will enter the interactive shell mode.
 
-### 0x2 Obtain Diagnosis Access
+### 0x2 Get Diagnosis Mode and Patch Updater Script
 
-In the shell, type `root` and press Enter. Follow the instructions. 
+Download [this PKG from this example](https://github.com/HappyZ/dpt-tools/blob/master/fw_updater_packer_by_shankerzhiwu/pkg_example/hack_basics/fw.pkg).
+This PKG does three things: changing diagnosis password, enabling diagnosis mode without OTG cable, and patch the updater script.
 
-It'll ask first if you have disabled the OTG id check, type `no` to proceed.
+In the interactive shell, type `fw` and press Enter key.
 
-After success, it'll ask you to confirm proceeding, press Enter key directly.
+It'll ask the file path of the PKG. Type the full file path, or drag the file into terminal. 
 
-Once success, do NOT re-run this. If it fails at the first part, re-run and answer `no` to the first question; if it fails at the second part, re-run `root` and answer `yes` to the first question.
+It'll ask you to confirm it is the correct file. Type `yes` and press Enter key.
 
-### 0x3 Enter Diagnosis Mode
+Your DPT will say `preparing for the update...` and then the DPT will restart.
 
-To enter diagnosis mode, type `diagnosis` and follow the instructions. 
+You will see multiple lines printing, starting with the LICENSE.
 
-(for Windows users, enter `COMx`, `x` as integer, based on your serial port)
+For every step, it will print the files being changed and pause for 30s. You can press the HOME key to bypass the waiting. 
 
-If tool exited by accident, directly use:
-```
-python dpt-tools.py --diagnosis
-```
+Note: In any case you find the printed message is weird, or errors happen that you see on the screen, you can press POWER key to roll back the original files and exit safely.
 
-If things went smoothly, you are now in diagnosis mode in the shell.
-
-### 0x4 Patch the Updater Script
-
-In the shell, type `patch-updater-bash`. **It is necessary to prevent a permanent brick if you flashed a malfunctioned PKG.**
-
-Once done, do NOT got back to step `0x2` and re-run the command. It may cause a permanent brick, as someone reported.
-
-If this step fails, do NOT power off your device. If you did power off/reboot, you may have a permanent brick. Stay inside diag mode, and manually correct the failed file(s) in `/usr/local/bin/` (using bash files in `assets` as an example, and make sure the permission of `updater_check.sh` and `start_eufwupdater.sh` are `755` and the ownership is `1496.1496`). 
-
-Up till here, you have full control over your device (rooted).
-
-Type `reboot &` to reboot DPT into normal system. And you can safely quit the tool (`quit`).
-
-### 0x5 Obtain Android ADB Access (Optional, Subject to Change)
+### 0x3 Obtain Android ADB Access (Optional, Subject to Change)
 
 If you want to install customized apps on your own, proceed. Otherwise you can stop here, and wait for flash-able PKGs coming out.
 
@@ -104,7 +80,7 @@ adb devices
 ```
 (Windows should do similar thing but at `C:\Users\<user profile>\.android\`)
 
-### 0x6 Obtain Android Root Access (Optional, Subject to Change)
+### 0x4 Obtain Android Root Access (Optional, Subject to Change)
 
 Download `FwUpdater.pkg` from this [example](https://github.com/HappyZ/dpt-tools/blob/master/fw_updater_packer_unpacker/pkg_example/flashable_supersu/).
 
