@@ -35,8 +35,6 @@ Alternatively, you can chmod a+rw /dev/ttyACM0 as superuser.
 My distro put the device at /dev/ttyACM0
 
 c) Once you've completed the patch-updater-bash step, type "Exit" within the DPT shell.
-d) Then press the reset nub once (next to the power button, simple press)
-e) Turn the device back on using the power button (simple press)
 
 I verify that it works.
 You can verify the version ID for the next step in Settings/About The Device
