@@ -59,6 +59,8 @@ For every step, it will print the files being changed and pause for 30s. You can
 
 Note: In any case you find the printed message is weird, or errors happen that you see on the screen, you can press POWER key to roll back the original files and exit safely.
 
+Note2: Absolute do NOT try to decompile the PKG on your computer via the unpack tool in the script.
+
 ### 0x3 Obtain Android ADB Access (Optional, Subject to Change)
 
 If you want to install customized apps on your own, proceed. Otherwise you can stop here, and wait for flash-able PKGs coming out.
