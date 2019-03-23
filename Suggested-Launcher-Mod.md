@@ -12,7 +12,7 @@ adb install -r E-Ink-Launcher_0.1.4.apk
 
 The following will overwrite any changes you have made to DPLauncher before.
 
-Download the [launcher_mod.tar.gz from here](https://github.com/HappyZ/dpt-tools/files/2998995/launcher_mod.tar.gz).
+Download the [launcher_mod.tar.gz from here](https://github.com/HappyZ/dpt-tools/blob/master/launcher_mod.tar.gz).
 
 On PC terminal:
 ```
@@ -30,3 +30,6 @@ adb shell chmod 0600 /data/system/ExtMgr.db-journal
 Then reboot the device.
 
 It will ask you which Launcher to choose by default, select the original `DPLauncher` (first one) is highly recommended to avoid behavior changes. It is NOT recommended to select the E-Ink-Launcher as the default one.
+
+# What it looks like
+
