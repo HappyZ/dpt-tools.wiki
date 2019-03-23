@@ -33,3 +33,6 @@ It will ask you which Launcher to choose by default, select the original `DPLaun
 
 # What it looks like
 
+<img src="https://github.com/HappyZ/dpt-tools/blob/master/screenshots/example_suggested_launcher_mod.png" width="400" />
+
+<img src="https://github.com/HappyZ/dpt-tools/blob/master/screenshots/example_suggested_launcher_mod2.png" width="400" />
