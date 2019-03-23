@@ -13,7 +13,7 @@ Just download a PKG and use `fw` in the `dpt-tools.py` (DPT in normal boot up)
 
 
 1. [Boot img mod](https://github.com/HappyZ/dpt-tools/tree/master/fw_updater_packer_unpacker/pkg_example/flashable_mod_boot_img). 
-Enabled ADB and mass storage. Suitable for `1.4.01.16100` (for RP1) or `1.4.02.09061` (for CP1).
+Enabled ADB and mass storage (likely conflict with DPA). Suitable for `1.4.01.16100` (for RP1) or `1.4.02.09061` (for CP1).
 2. [Boot img mod without mass storage](https://github.com/HappyZ/dpt-tools/blob/master/fw_updater_packer_unpacker/pkg_example/flashable_mod_boot_img_no_mass_storage). 
 Enabled ADB only. Suitable for `1.4.01.16100` (for RP1) or `1.4.02.09061` (for CP1).
 3. [Root in Android](https://github.com/HappyZ/dpt-tools/blob/master/fw_updater_packer_unpacker/pkg_example/flashable_supersu/). Install SuperSU (no APK, binary executables only).
