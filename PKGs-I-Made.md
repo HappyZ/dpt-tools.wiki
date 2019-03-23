@@ -2,7 +2,7 @@ Here is a list of PKGs you can flash made by me. Unless specified, all PKGs here
 
 # Prerequisite
 
-`patch-updater-bash` has been performed in diagnosis mode (version after 02/09/2019).
+Updater script has been patched (versions after 02/09/2019).
 
 # Installation
 
