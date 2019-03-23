@@ -72,7 +72,7 @@ If not, request it in [Issues](https://github.com/HappyZ/dpt-tools/issues) and w
 
 The modification will change your Android boot partition. 
 
-Download `FwUpdater.pkg` from this [example](https://github.com/HappyZ/dpt-tools/tree/master/fw_updater_packer_unpacker/pkg_example/flashable_mod_boot_img).
+Download `FwUpdater.pkg` from this [example](https://github.com/HappyZ/dpt-tools/tree/master/fw_updater_packer_unpacker/pkg_example/flashable_mod_boot_img_no_mass_storage) or this [example](https://github.com/HappyZ/dpt-tools/tree/master/fw_updater_packer_unpacker/pkg_example/flashable_mod_boot_img).
 
 In the interactive shell, type `fw` and press Enter key.
 
