@@ -57,6 +57,8 @@ You will see multiple lines printing, starting with the LICENSE.
 
 For every step, it will print the files being changed and pause for 30s. You can press the HOME key to bypass the waiting. 
 
+After update, it will say `update failure`, but it is actually flashed.
+
 Note: In any case you find the printed message is weird, or errors happen that you see on the screen, you can press POWER key to roll back the original files and exit safely.
 
 Note2: Absolute do NOT try to decompile the PKG on your computer via the unpack tool in the script.
