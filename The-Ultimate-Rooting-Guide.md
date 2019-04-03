@@ -84,7 +84,7 @@ Your DPT will say `preparing for the update...` and then the DPT will restart an
 
 After update, it will say `update failure`, but it is actually flashed.
 
-And you can run `adb devices` on your computer to see if your DPT appears.
+And you can run `adb devices` on your computer to see if your DPT appears (it may take a while to show up after DPT boots up).
 
 Note: we are still unclear about [the issue DPA cannot be connected](https://github.com/HappyZ/dpt-tools/issues/58).
 
