@@ -1,0 +1,56 @@
+# About this guide
+
+Upgrade via official approach may affect your rooted device. Therefore, here is the guide with modified PKG.
+
+If you are new, go to the [basic hack](https://github.com/HappyZ/dpt-tools/wiki/The-Ultimate-Rooting-Guide). If you already hacked your device, it is not necessary to redo the hack unless told so.
+
+# Assumptions
+This guide assumes you are already familiar with `python dpt-tools.py`. Also we assume you already hacked your device. It does not matter what version you are on currently.
+
+# Upgrade Process
+
+## Preparation
+
+Download the PKG of the desired version:
+* [1.6.00.15110 from mega.nz](https://mega.nz/#F!fKZTQaSb!wkXMplGV5ss6Bxv6WaWU4Q)
+  * this mod contains the adbd with root in boot img
+  * it also adds modified AppLauncher with the app drawer as well as the android settings
+
+Always make a backup of all your documents before you update.
+
+## Method 1: if you can still open normal system
+
+Run `python dpt-tools.py` and type `fw`.
+
+Enter the absolute file path of the downloaded `FwUpdater.pkg`.
+
+Fingers crossing, and wait for it reboots.
+
+If you have never updated to the latest firmware before, it will say "update successfull". Otherwise, it will say "failed" but it is actually updated.
+
+Enjoy.
+
+
+## Method 2: if you can get into diagnosis mode
+
+This is more like a recovery method. 
+
+Run `python dpt-tools.py --diagnosis`, and follow the instruction to get into diagnosis mode.
+
+Enter `install-pkg` and your PC will see mass storage. Put downloaded `FwUpdater.pkg` into the drive. Eject the drive, and press `Enter`.
+
+
+### Optional Readings
+
+To independently restore `boot.img` or `system.img`, use `restore-boot-img` or `restore-system-img` and follow the instruction.
+
+Note: since 05/17/2019, it is required to use name `boot.img` or `system.img` in the drive to make it work.
+
+For `system.img`, when it asks you about `sparse image`, try to say `yes` first. If errors occur, try again and say `no`. 
+
+
+# After Updates
+
+## Halting at `waiting..` with a `cancel` button
+
+If it halts at `waiting..` with a `cancel` button, it means it misses a system folder named `Note`. To solve this, you need to 
