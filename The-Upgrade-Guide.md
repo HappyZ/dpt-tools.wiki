@@ -27,7 +27,7 @@ Methods 2 and 3 will wipe the entire system partition, so you will need to re-in
 
 ## Method 1
 
-This method will NOT wipe everything.
+This method should not wipe your apps and data, but always remember to backup first.
 
 Step 1: do the official update. It will remove adb functions and AppLauncher will likely crash.
 
