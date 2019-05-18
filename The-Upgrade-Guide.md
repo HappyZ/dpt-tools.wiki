@@ -18,9 +18,22 @@ Download the PKG of the desired version:
 
 Always make a backup of all your documents before you update.
 
-Also, the update will wipe the entire system partition, so you will need to re-install your apps (until the day we find the right way coping with `sparse_extract_file`).
 
-## Method 1: if you can still open normal system
+## Method 1: 
+
+This method will NOT wipe everything.
+
+Step 1: do the official update. It will remove adb functions and AppLauncher will likely crash.
+
+Step 2: re-do the hack starting from the 2nd step from [this guide](https://github.com/HappyZ/dpt-tools/wiki/The-Ultimate-Rooting-Guide#0x2-get-diagnosis-mode-and-patch-updater-script)
+
+Enjoy.
+
+```
+The following two methods will wipe the entire system partition, so you will need to re-install your apps (until the day we find the right way coping with `sparse_extract_file`).
+```
+
+## Method 2: if you can still open normal system
 
 Run `python dpt-tools.py` and type `fw`.
 
@@ -42,6 +55,7 @@ Run `python dpt-tools.py --diagnosis`, and follow the instruction to get into di
 Enter `install-pkg` and your PC will see the mass storage drive. Put the downloaded `FwUpdater.pkg` into the drive. Eject the drive, and follow the instruction.
 
 Enjoy.
+
 
 ### Optional Readings
 
