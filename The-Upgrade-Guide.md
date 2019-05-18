@@ -9,7 +9,7 @@ This guide assumes you are already familiar with `python dpt-tools.py`. Also we 
 
 # Upgrade Process
 
-## Preparation
+## Preparation (except for method 1)
 
 Download the PKG of the desired version:
 * [1.6.00.15110 from mega.nz](https://mega.nz/#F!fKZTQaSb!wkXMplGV5ss6Bxv6WaWU4Q)
