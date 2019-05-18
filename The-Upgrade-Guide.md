@@ -18,6 +18,8 @@ Download the PKG of the desired version:
 
 Always make a backup of all your documents before you update.
 
+Also, the update will wipe the entire system partition, so you will need to re-install your apps (until the day we find the right way coping with `sparse_extract_file`).
+
 ## Method 1: if you can still open normal system
 
 Run `python dpt-tools.py` and type `fw`.
