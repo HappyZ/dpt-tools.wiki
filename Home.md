@@ -6,6 +6,7 @@ Please find useful write-ups here.
 
 1. [The Rooting Guide](https://github.com/HappyZ/dpt-tools/wiki/The-Ultimate-Rooting-Guide)
    - [An "Unofficial" Linux Rooting Guide](https://github.com/HappyZ/dpt-tools/wiki/An-%22Unofficial%22-Linux-Rooting-Guide-by-Kevin) thanks to @Kevin
+2. [The Upgrading Guide](https://github.com/HappyZ/dpt-tools/wiki/The-Upgrading-Guide)
 2. [The Launcher Mod](https://github.com/HappyZ/dpt-tools/wiki/Suggested-Launcher-Mod)
 3. [How to install KOReader on DPT-RP1](https://github.com/HappyZ/dpt-tools/wiki/How-to-install-KOReader-on-DPT-RP1) thanks to @Zack-Q
 4. [PKGs I Made](https://github.com/HappyZ/dpt-tools/wiki/PKGs-I-Made)
