@@ -19,7 +19,13 @@ Download the PKG of the desired version:
 Always make a backup of all your documents before you update.
 
 
-## Method 1: 
+```
+Method 1 is not a clean install and may have unknown crashes.
+
+Methods 2 and 3 will wipe the entire system partition, so you will need to re-install your apps.
+```
+
+## Method 1
 
 This method will NOT wipe everything.
 
@@ -31,9 +37,6 @@ Step 3: after getting back adb, re-apply [the AppLauncher mode](https://github.c
 
 Enjoy.
 
-```
-The following two methods will wipe the entire system partition, so you will need to re-install your apps (until the day we find the right way coping with `sparse_extract_file`).
-```
 
 ## Method 2: if you can still get into normal system
 
