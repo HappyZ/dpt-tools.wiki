@@ -37,8 +37,9 @@ This is more like a recovery method.
 
 Run `python dpt-tools.py --diagnosis`, and follow the instruction to get into diagnosis mode.
 
-Enter `install-pkg` and your PC will see mass storage. Put downloaded `FwUpdater.pkg` into the drive. Eject the drive, and follow the instruction.
+Enter `install-pkg` and your PC will see the mass storage drive. Put the downloaded `FwUpdater.pkg` into the drive. Eject the drive, and follow the instruction.
 
+Enjoy.
 
 ### Optional Readings
 
