@@ -39,6 +39,7 @@ Run `python dpt-tools.py --diagnosis`, and follow the instruction to get into di
 
 Enter `install-pkg` and your PC will see mass storage. Put downloaded `FwUpdater.pkg` into the drive. Eject the drive, and press `Enter`.
 
+Finally, 
 
 ### Optional Readings
 
@@ -53,4 +54,6 @@ For `system.img`, when it asks you about `sparse image`, try to say `yes` first.
 
 ## Halting at `waiting..` with a `cancel` button
 
-If it halts at `waiting..` with a `cancel` button, it means it misses a system folder named `Note`. To solve this, you need to 
+If it halts at `waiting..` with a `cancel` button, it means it misses a system folder named `Note`. To solve this, you need to press `cancel` and then reset the device.
+
+After reset, when it asks you about default launcher, use `DigitalPaperApp`.
