@@ -31,7 +31,7 @@ This method should not wipe your apps and data, but always remember to backup fi
 
 Step 1: do the official update. It will remove adb functions and AppLauncher will likely crash.
 
-Step 2: re-do the hack starting from the 2nd step from [this guide](https://github.com/HappyZ/dpt-tools/wiki/The-Ultimate-Rooting-Guide#0x2-get-diagnosis-mode-and-patch-updater-script)
+Step 2: re-do the 3rd and 4th step from [this guide](https://github.com/HappyZ/dpt-tools/wiki/The-Ultimate-Rooting-Guide#0x3-obtain-android-adb-root-access)
 
 Step 3: after getting back adb, re-apply [the AppLauncher mod](https://github.com/HappyZ/dpt-tools/wiki/Suggested-Launcher-Mod)
 
