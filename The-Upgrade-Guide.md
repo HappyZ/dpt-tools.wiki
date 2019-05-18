@@ -26,7 +26,7 @@ Enter the absolute file path of the downloaded `FwUpdater.pkg`.
 
 Fingers crossing, and wait for it reboots.
 
-If you have never updated to the latest firmware before, it will say "update successfull". Otherwise, it will say "failed" but it is actually updated.
+If you have never updated to the latest firmware before, it will say "update successful". Otherwise, it will say "failed" but it is actually updated.
 
 Enjoy.
 
@@ -37,9 +37,8 @@ This is more like a recovery method.
 
 Run `python dpt-tools.py --diagnosis`, and follow the instruction to get into diagnosis mode.
 
-Enter `install-pkg` and your PC will see mass storage. Put downloaded `FwUpdater.pkg` into the drive. Eject the drive, and press `Enter`.
+Enter `install-pkg` and your PC will see mass storage. Put downloaded `FwUpdater.pkg` into the drive. Eject the drive, and follow the instruction.
 
-Finally, 
 
 ### Optional Readings
 
