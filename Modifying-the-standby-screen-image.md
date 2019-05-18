@@ -1,3 +1,6 @@
+Note: you cannot reuse old modified framework-res.apk to replace the one in the new firmware, as it has been changed. After upgrading, all changes to the system partition are wiped. Therefore, you need to redo it.
+
+
 The screen is rendered at boot by com.android.server.power.PowerManagerService . PowerManagerService calls configChanged in com.sony.infras.standbyscreenmanager.StandbyScreenManager . StandbyScreenManager renders a layout to a bitmap and sets the standby screen by calling setStandbyScreenBitmap in com.sony.infras.dp_libraries.systemutil.SystemUtil$EpdUtil. These classes can be found in /system/framework/arm/services.odex .
 
 The layout is defined in /system/framework/framework-res.apk at /res/layout/screen_standby.xml . This layout refers to @drawable/img_digitalpaper_stamp which can be found at /res/drawable-mdpi-v4/img_digitalpaper_stamp.png. It also refers to @string/STR_SCRLINE_1001 which is the "Pressing the power button" line at the top. This can be found in /res/values/strings.xml.
