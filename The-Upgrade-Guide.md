@@ -35,7 +35,7 @@ Enjoy.
 The following two methods will wipe the entire system partition, so you will need to re-install your apps (until the day we find the right way coping with `sparse_extract_file`).
 ```
 
-## Method 2: if you can still open normal system
+## Method 2: if you can still get into normal system
 
 Run `python dpt-tools.py` and type `fw`.
 
