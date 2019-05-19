@@ -51,7 +51,7 @@ If you have never updated to the latest firmware before, it will say "update suc
 Enjoy.
 
 
-## Method 2: if you can get into diagnosis mode
+## Method 3: if you can get into diagnosis mode
 
 This is more like a recovery method. 
 
