@@ -2,7 +2,7 @@
 
 This guide provides basic rooting procedure in details. If you are new, this is the right place to start.
 
-If you already hacked the system, but want to upgrade, please use [this guide](https://github.com/HappyZ/dpt-tools/wiki/The-Upgrading-Guide).
+If you already hacked the system, but want to upgrade, please use [this guide](https://github.com/HappyZ/dpt-tools/wiki/The-Upgrade-Guide).
 
 # Requirements
 
