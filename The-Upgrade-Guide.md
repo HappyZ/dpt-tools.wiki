@@ -82,3 +82,7 @@ Download this [FwUpdater.pkg](https://github.com/HappyZ/dpt-tools/blob/master/fw
 If it halts at `waiting..` with a `cancel` button, it means it misses a system folder named `Note`. To solve this, you need to press `cancel` and then reset the device.
 
 After reset, when it asks you about default launcher, use `DigitalPaperApp`.
+
+## AppLauncher Crashes
+
+Re-do [the launcher mod](https://github.com/HappyZ/dpt-tools/wiki/Suggested-Launcher-Mod). It happened because even though system partition is changed, data partition remained untouched (so do ExtMgr.db and ExtMgr.db-journal). Since I added the launcher mod to the system, to solve the crash, you need to overwrite `ExtMgr.db` and `ExtMgr.db-journal` as suggested in [the launcher mod](https://github.com/HappyZ/dpt-tools/wiki/Suggested-Launcher-Mod).
