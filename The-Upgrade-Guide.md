@@ -83,6 +83,10 @@ If it halts at `waiting..` with a `cancel` button, it means it misses a system f
 
 After reset, when it asks you about default launcher, use `DigitalPaperApp`.
 
-## AppLauncher Crashes
+## AppLauncher crashes
 
 Re-do [the launcher mod](https://github.com/HappyZ/dpt-tools/wiki/Suggested-Launcher-Mod). It happened because even though system partition is changed, data partition remained untouched (so do ExtMgr.db and ExtMgr.db-journal). Since I added the launcher mod to the system, to solve the crash, you need to overwrite `ExtMgr.db` and `ExtMgr.db-journal` as suggested in [the launcher mod](https://github.com/HappyZ/dpt-tools/wiki/Suggested-Launcher-Mod).
+
+## Changing pen color does not work
+
+Or equivalently the setting of pen color is empty. To solve this, you have to reset the device by going to "System Settings" and then "Initialize DPT". Before doing so, back up your documents.
