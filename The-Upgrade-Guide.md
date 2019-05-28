@@ -79,7 +79,7 @@ Download this [FwUpdater.pkg](https://github.com/HappyZ/dpt-tools/blob/master/fw
 
 ## Halting at `waiting..` with a `cancel` button
 
-If it halts at `waiting..` with a `cancel` button, it means it misses a system folder named `Note`. To solve this, you need to press `cancel` and then reset the device.
+If it halts at `waiting..` with a `cancel` button, it means it misses a system folder named `Note`. To solve this, you need to press `cancel` (wait for a minute or two) and then reset the device.
 
 After reset, when it asks you about default launcher, use `DigitalPaperApp`.
 
