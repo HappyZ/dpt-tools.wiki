@@ -1,3 +1,14 @@
+# What to expect
+
+What's reseted:
+* User data
+* User installed apps
+* AppLauncher mods (just databases)
+
+What's not reseted:
+* Android boot image hacks (e.g., adb)
+* System roots and apps
+
 # Normal System
 
 ## Method 1
