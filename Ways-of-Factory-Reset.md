@@ -26,3 +26,7 @@ In diagnosis mode, run the following
 cd /usr/local/bin
 ./factory_reset.sh
 ```
+
+# If not working...
+
+If you can still get into diagnosis, it is a good sign. Likely the partition is messed up, or your update script has weird issues. Further information is needed to debug this.
