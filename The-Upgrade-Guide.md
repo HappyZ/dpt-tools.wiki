@@ -19,6 +19,7 @@ Download the PKG of the desired version:
 If you were using mass storage, please clear everything in mass storage to prevent update failure due to insufficient space.
 
 Finally, always make a backup of all your documents before you update.
+**And remember that just syncing the DPT with your PC does not automatically backup your documents!**
 
 
 ```
