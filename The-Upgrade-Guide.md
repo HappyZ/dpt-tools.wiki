@@ -93,3 +93,6 @@ Re-do [the launcher mod](https://github.com/HappyZ/dpt-tools/wiki/Suggested-Laun
 ## Changing pen color does not work
 
 Or equivalently the setting of pen color is empty. To solve this, you have to reset the device by going to "System Settings" and then "Initialize DPT". Before doing so, back up your documents.
+
+## Weird issues on other crashes
+Well, reset. If you can't get into the original system and use system settings to reset, then go to diagnosis mode and reset from there. Ways to reset is written in another wiki page.
