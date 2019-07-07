@@ -8,6 +8,8 @@ If you already hacked the system, but want to upgrade, please use [this guide](h
 
 It works on any DPT-RP1s or DPT-CP1s with version number `1.6.00.15110` or below as of 06/03/2019.
 
+NOTE: Sony has [announced](https://pro.sony/cn/service/20190627.shtml) there's a problem with `1.6.00.15110`. Please stop updating to this version.
+
 # Requirements
 
 ### Software
