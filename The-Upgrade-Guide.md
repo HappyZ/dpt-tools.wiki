@@ -4,6 +4,8 @@ Upgrade via official approach may affect your rooted device. Therefore, here is 
 
 If you are new, go to the [basic hack](https://github.com/HappyZ/dpt-tools/wiki/The-Ultimate-Rooting-Guide). If you already hacked your device, it is not necessary to redo the hack unless told so.
 
+NOTE: Sony has [announced](https://www.sony.jp/digital-paper/info/20190617.html) there's a problem with 1.6.00.15110. Please stop updating to this version.
+
 # Assumptions
 This guide assumes you are already familiar with `python dpt-tools.py`. Also we assume you already hacked your device. It does not matter what version you are on currently.
 
@@ -12,7 +14,7 @@ This guide assumes you are already familiar with `python dpt-tools.py`. Also we 
 ## Preparation (except for method 1)
 
 Download the PKG of the desired version:
-* [1.6.00.15110 from mega.nz](https://mega.nz/#F!fKZTQaSb!wkXMplGV5ss6Bxv6WaWU4Q)
+* ~~[1.6.00.15110 from mega.nz](https://mega.nz/#F!fKZTQaSb!wkXMplGV5ss6Bxv6WaWU4Q)~~
   * this mod contains the adbd with root in boot img
   * it also adds modified AppLauncher with the app drawer as well as the android settings
 
