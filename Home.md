@@ -3,7 +3,7 @@ It's super long to write in README.md. So I moved things here for easier write-u
 Please find useful write-ups here.
 
 
-# To Sellers on Taobao# 
+# To Sellers on Taobao
 Sorry I just have to write this at the beginning of the wiki.
 
 So I took a look at Taobao and I am truly surprised about the market there. I do not oppose anyone to 1) use my tool and 2) charge your customers for the *labor fee* to fix things, or developing your *own software* for DPT. 
