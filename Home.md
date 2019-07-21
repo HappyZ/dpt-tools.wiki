@@ -2,6 +2,17 @@ It's super long to write in README.md. So I moved things here for easier write-u
 
 Please find useful write-ups here.
 
+
+# To Sellers on Taobao# 
+Sorry I just have to write this at the beginning of the wiki.
+
+So I took a look at Taobao and I am truly surprised about the market there. I do not oppose anyone to 1) use my tool and 2) charge your customers for the *labor fee* to fix things, or developing your *own software* for DPT. 
+
+However, I strongly oppose those who simply used my tool for reselling and left users with dirty, crappy stuff - and in they end they come to blame this open-source community, and blame me. Also, I do hope you, the sellers, could *appreciate* the efforts here, instead of *criticizing* the work. It is quite unpleasant and disappointing to see how this type of promotions works in practice.
+
+We open the gate for everyone to have access to stuff they deserve, and so we deserve the applause.
+
+
 # For beginners
 
 1. [The Rooting Guide](https://github.com/HappyZ/dpt-tools/wiki/The-Ultimate-Rooting-Guide)
