@@ -16,9 +16,11 @@ We open the gate for everyone to have access to stuff they deserve, and so we de
 # For beginners
 
 1. [The Rooting Guide](https://github.com/HappyZ/dpt-tools/wiki/The-Ultimate-Rooting-Guide)
-2. [The Launcher Mod](https://github.com/HappyZ/dpt-tools/wiki/Suggested-Launcher-Mod)
-   - [How to install KOReader on DPT-RP1](https://github.com/HappyZ/dpt-tools/wiki/How-to-install-KOReader-on-DPT-RP1) thanks to @Zack-Q
    - [An "Unofficial" Linux Rooting Guide](https://github.com/HappyZ/dpt-tools/wiki/An-%22Unofficial%22-Linux-Rooting-Guide-by-Kevin) thanks to @Kevin
+2. Enhancing System After Rooting
+   - [The Launcher Mod](https://github.com/HappyZ/dpt-tools/wiki/Suggested-Launcher-Mod)
+   - [How to install KOReader on DPT-RP1](https://github.com/HappyZ/dpt-tools/wiki/How-to-install-KOReader-on-DPT-RP1) thanks to @Zack-Q
+   - [Chinese font correction](https://github.com/HappyZ/dpt-tools/issues/110) thanks to @grinning2015
 3. [The Upgrading Guide](https://github.com/HappyZ/dpt-tools/wiki/The-Upgrade-Guide)
 4. [Methods to Factory Reset](https://github.com/HappyZ/dpt-tools/wiki/Ways-of-Factory-Reset)
 5. [PKGs I Made](https://github.com/HappyZ/dpt-tools/wiki/PKGs-I-Made)
