@@ -111,6 +111,14 @@ And you can run `adb devices` on your computer to see if your DPT appears (it ma
 
 ### 0x4 Obtain Android Root Access (Optional, Subject to Change)
 
+This is not dependent on step 0x3.
+
 Download `FwUpdater.pkg` from this [example](https://github.com/HappyZ/dpt-tools/blob/master/fw_updater_packer_unpacker/pkg_example/flashable_supersu/).
 
 Boot into normal system, use `fw` in the tool.
+
+### 0x5 AppLauncher Mod (Optional)
+
+This depends on step 0x3.
+
+Check [this wiki page](https://github.com/HappyZ/dpt-tools/wiki/Suggested-Launcher-Mod)
