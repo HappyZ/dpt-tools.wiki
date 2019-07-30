@@ -22,9 +22,10 @@ Just download a PKG and use `fw` in the `dpt-tools.py` (DPT in normal boot up)
 4. ~Full system mod for v1.6.00.15110~ with adb and customized launcher by default. Reset is suggested after flashed it (official PKG has bugs)
 
 # Officials
-These are the official PKGs except I disabled the version check so you can flash any you like. Just make sure you are flashing the right PKG for your device model.
+These are the official PKGs except I disabled the version check so you can flash any you'd like. Just make sure you are flashing the right PKG for your device model.
 1. [Official CP1 v1.4.02.09061](https://mega.nz/#F!qexz1QwL!mRBd10n6xFtqeLnE18q5qg) from mega.nz
 2. [Official RP1 v1.4.01.16100](https://mega.nz/#F!iSgT2YjR!MRneJGc8z0ouaMi0bHV0Lw) from mega.nz
-3. ~Official CP1/RP1 v1.6.00.15110 from mega.nz~ (official PKG has bugs)
+3. ~Official CP1/RP1 v1.6.00.15110 from mega.nz~ (official PKG has bugs, no longer provided)
+4. [Official CP1/RP1 v1.6.02.06240](https://mega.nz/#F!CfwVQYTQ!3rEmLucFKgV-opH7LAHwJA) from mega.nz
 
 To recover to the official image, if you cannot boot into normal system and use `fw`, then follow [issue #31](https://github.com/HappyZ/dpt-tools/issues/31). Note: when it asks for if you offer the sparse image, say `yes` if you get the `system.img` from the official PKG!! Multiple people brick their device by saying `no`.
