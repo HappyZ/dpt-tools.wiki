@@ -91,8 +91,8 @@ The modification will change your Android boot partition.
 Download corresponding PKG for your system version:
 * `1.4.01.16100` (for RP1) [download](https://github.com/HappyZ/dpt-tools/blob/6e8e30c0062ac51410caa9ddf5adb959d84ab038/fw_updater_packer_unpacker/pkg_example/flashable_mod_boot_img_no_mass_storage/FwUpdater.pkg)
 * `1.4.02.09061` (for CP1) [download](https://github.com/HappyZ/dpt-tools/blob/6e8e30c0062ac51410caa9ddf5adb959d84ab038/fw_updater_packer_unpacker/pkg_example/flashable_mod_boot_img_no_mass_storage_cp1/FwUpdater.pkg)
-* `1.6.00.15110` (for both RP1 & CP1) ~download~ (official PKG has bugs)
-* `1.6.02.06240` (for both RP1 & CP1) [download](#) est. available 08/xx/2019
+* `1.6.00.15110` (for both RP1 & CP1) ~download~ (official PKG has bugs, removed)
+* `1.6.02.06240` (for both RP1 & CP1) [download](https://github.com/HappyZ/dpt-tools/blob/3b144d2997136531c71c5619bc0209701c94e550/fw_updater_packer_unpacker/pkg_example/flashable_mod_boot_img_1.6.02.06240/FwUpdater.pkg) 07/30/2019 released earlier than expected, ta-da!
 
 If not found, request it in [Issues](https://github.com/HappyZ/dpt-tools/issues) and wait for your modifications out. Don't proceed with a different version.
 
