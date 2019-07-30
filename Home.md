@@ -4,7 +4,7 @@ Please find useful write-ups here.
 
 
 ***
-We open the gate for everyone to have access to stuff they deserve, and so we deserve the applause.
+We open the gate for freedom others deserve, and we deserve to shine :)
 ***
 
 
