@@ -7,57 +7,58 @@ If you have never rooted, go to the [basic hack](https://github.com/HappyZ/dpt-t
 # Assumptions
 This guide assumes you are already familiar with `python dpt-tools.py`. Also we assume you already hacked your device. It does not matter what version you are on currently.
 
-# Upgrade Process
+# Upgrade/Downgrade Process
 
 Note: always make a backup of all your documents before you update.
 
 **And remember that just syncing the DPT with your PC does not automatically backup your documents!**
 
 
-## Method 1: Official Update
+## Method 1: Official Update (Upgrade Only)
 
 You can do the official update if you are updating to `1.6.02.06240` or lower version (07/30/2019). Notice you can only do this exactly **ONCE**, and after doing it, your version number will stick to whichever version you updated to.
 
 If you try to do this the 2nd time, it will not flash and will fail. 
 
-
 Step 1: do the official update (you can only do it exactly ONCE). It will say `successful`. But this will remove ADB. Also `AppLauncher` will likely crash if you did the launcher mod before.
+
+Now don't panic. Use `python dpt-tools.py` to do the following:
 
 Step 2: get back ADB by redoing the 3rd step from [this guide](https://github.com/HappyZ/dpt-tools/wiki/The-Ultimate-Rooting-Guide#0x3-obtain-android-adb-root-access). It will pop up error saying `error: unable to update` but is normal. It will still show `AppLauncher crashed`.
 
-Step 3: re-apply [the AppLauncher mod](https://github.com/HappyZ/dpt-tools/wiki/Suggested-Launcher-Mod)
+Step 3: re-apply [the AppLauncher mod](https://github.com/HappyZ/dpt-tools/wiki/Suggested-Launcher-Mod). After reboot, you will have no problem with `AppLauncher` any more!
 
 Enjoy.
 
 
-## Method 2: if you can still get into normal system
+## Method 2: Unofficial Upgrade/Downgrade in Normal System
 
-Run `python dpt-tools.py` and type `fw`.
+Procedure is the same as above, except for Step 1. Use `python dpt-tools.py` to do the following:
 
-Enter the absolute file path of the above `FwUpdater.pkg` at your choice.
+Step 1: Download the [official PKGs I made](https://github.com/HappyZ/dpt-tools/wiki/PKGs-I-Made#officials). If you have never updated to the latest firmware before, it will say "update successful". Otherwise, it will say "error: unable to update" but it is actually updated. Also, ADB is gone, and `AppLauncher` crashes. But don't panic.
 
-Fingers crossing, and wait for it reboots.
+Step 2: get back ADB by redoing the 3rd step from [this guide](https://github.com/HappyZ/dpt-tools/wiki/The-Ultimate-Rooting-Guide#0x3-obtain-android-adb-root-access). It will pop up error saying `error: unable to update` but is normal. It will still show `AppLauncher crashed`.
 
-If you have never updated to the latest firmware before, it will say "update successful". 
-Otherwise, it will say "failed" but it is actually updated.
+Step 3: re-apply [the AppLauncher mod](https://github.com/HappyZ/dpt-tools/wiki/Suggested-Launcher-Mod). After reboot, you will have no problem with `AppLauncher` any more!
 
 Enjoy.
 
 
-## Method 3: if you can get into diagnosis mode
+## Method 3: Unofficial Upgrade/Downgrade in Diagnosis
 
 This is more like a recovery method. 
 
 Run `python dpt-tools.py --diagnosis`, and follow the instruction to get into diagnosis mode.
 
 Enter `install-pkg` and your PC will see the mass storage drive. 
-Put the downloaded `FwUpdater.pkg` from above into the drive. 
-Eject the drive, and follow the instruction.
+Put the downloaded `FwUpdater.pkg` from [official PKGs I made](https://github.com/HappyZ/dpt-tools/wiki/PKGs-I-Made#officials), and follow the instruction on screen.
+
+After flashed, you can follow steps 2 & 3 in above Method 2 to recover `AppLauncher` crash.
 
 Enjoy.
 
 
-### Optional Readings
+### Optional Readings on System Recovery
 
 To independently restore `boot.img` or `system.img`, use `restore-boot-img` or `restore-system-img` and follow the instruction.
 
