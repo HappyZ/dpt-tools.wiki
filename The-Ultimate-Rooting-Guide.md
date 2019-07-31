@@ -12,9 +12,7 @@ It works on any DPT-RP1s or DPT-CP1s with version number `1.6.02.06240` or below
 
 ### Software
 
-You need to install `python 3`.
-
-You also need to do the following after getting `python 3`:
+You need to install `python 3`. And then install the following in computer terminal:
 
 ```
 pip install httpsig pyserial urllib3 requests
@@ -22,11 +20,11 @@ pip install httpsig pyserial urllib3 requests
 
 If you have Windows PC, make sure your PATH environment is correct so you can run `python` and `pip` properly.
 
+Also, download `dpt-tools` from the git.
+
 ### Hardware
 
-You need your DPT device, of course. And you need a microUSB cable that can connect your DPT to your computer.
-
-You also need the DPT to be charged at least 80% (just to be safe).
+You need your DPT device, of course. And you need a micro USB cable that can connect your DPT to your computer. You also need the DPT to be charged at least 80% (just to be safe).
 
 # Steps
 
@@ -34,7 +32,7 @@ For the following steps, we assume your device boots up normally, and has connec
 
 ### 0x1 Validate Successful Connection
 
-Simply run `python dpt-tools.py` and it should automatically find required information. 
+Simply run `python dpt-tools.py` in computer terminal and it should automatically find required information. 
 
 If success, you will see:
 
@@ -58,7 +56,7 @@ You can also specify your id and key files (referred from [janten's dpt-rp1-py](
 python dpt-tools.py -id <deviceid file path> -k <your key file path> -ip <ip address>
 ```
 
-Then you will enter the interactive shell mode.
+Then you will enter the **interactive shell model** on your computer terminal.
 
 
 ### 0x2 Get Diagnosis Mode and Patch Updater Script
@@ -70,19 +68,17 @@ In the interactive shell, type `fw` and press Enter key.
 
 It'll ask the file path of the PKG. Type the full file path, or drag the file into terminal. 
 
-It'll ask you to confirm it is the correct file. Type `yes` and press Enter key.
+Then it'll ask you to confirm it is the correct file. Type `yes` and press Enter key. Your DPT will say `preparing for the update...` and then the DPT will restart. 
 
-Your DPT will say `preparing for the update...` and then the DPT will restart.
+You will see multiple lines printing, starting with the LICENSE. For every step, it will print the files being changed and pause for 30s. You can press the HOME key to bypass the waiting. 
 
-You will see multiple lines printing, starting with the LICENSE.
-
-For every step, it will print the files being changed and pause for 30s. You can press the HOME key to bypass the waiting. 
-
-After update, it will say `update failure`, but it is actually flashed.
+After update, it will claim the update failed, but it is actually succeeded!
 
 Note: In any case you find the printed message is weird, or errors happen that you see on the screen, you can press POWER key to roll back the original files and exit safely.
 
 Note2: Absolute do NOT try to decompile the PKG on your computer via the unpack tool in the script.
+
+Note3: You can validate this later by getting into the diagnosis mode and see if 3 bars appearing on top left. If so, congrats. If not, something is not right.
 
 ### 0x3 Obtain Android ADB (Root) Access
 
