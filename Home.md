@@ -19,6 +19,7 @@ We open the gate for freedom others deserve, and we deserve to shine :)
 3. [The Upgrading Guide](https://github.com/HappyZ/dpt-tools/wiki/The-Upgrade-Guide)
 4. [Methods to Factory Reset](https://github.com/HappyZ/dpt-tools/wiki/Ways-of-Factory-Reset)
 5. [PKGs I Made](https://github.com/HappyZ/dpt-tools/wiki/PKGs-I-Made)
+6. [The Unroot Guide](https://github.com/HappyZ/dpt-tools/wiki/The-Unroot-Guide)
 
 # For advanced tech savvy
 
