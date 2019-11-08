@@ -20,7 +20,7 @@ We open the gate for freedom others deserve, and we deserve to shine :)
 4. [Methods to Factory Reset](https://github.com/HappyZ/dpt-tools/wiki/Ways-of-Factory-Reset)
 5. [PKGs I Made](https://github.com/HappyZ/dpt-tools/wiki/PKGs-I-Made)
 6. [The Unroot Guide](https://github.com/HappyZ/dpt-tools/wiki/The-Unroot-Guide)
-7. [Resolving issue when DPA cannot find DPT to pair (Windows)](https://github.com/HappyZ/dpt-tools/wiki/Resolving-Pairing-Issue-DPA)
+7. [Resolving issue when DPA cannot find DPT to pair (Windows)](https://github.com/HappyZ/dpt-tools/wiki/Resolving-Pairing-Issue-DPA) thanks to @Cmf0rTS1997
 
 # For advanced tech savvy
 
@@ -28,7 +28,7 @@ We open the gate for freedom others deserve, and we deserve to shine :)
 2. [DIY Launcher App, ADB Tricks](https://github.com/HappyZ/dpt-tools/wiki/ADB-Tricks,-DIY-Launcher-App)
 3. [Packing & Unpacking boot.img](https://github.com/HappyZ/dpt-tools/wiki/boot.img-unpack-and-pack)
 4. [Getting into diagnosis mode via terminal](https://github.com/HappyZ/dpt-tools/wiki/diagnosis-mode-in-terminal)
-5. [Un-brick and or skip the uploaded PKG](https://github.com/HappyZ/dpt-tools/wiki/Unbrick-and-or-Skip-Uploaded-PKG) thanks to @Cmf0rTS1997
+5. [Un-brick and or skip the uploaded PKG](https://github.com/HappyZ/dpt-tools/wiki/Unbrick-and-or-Skip-Uploaded-PKG)
 
 # Donations
 
