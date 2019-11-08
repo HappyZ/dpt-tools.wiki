@@ -20,6 +20,7 @@ We open the gate for freedom others deserve, and we deserve to shine :)
 4. [Methods to Factory Reset](https://github.com/HappyZ/dpt-tools/wiki/Ways-of-Factory-Reset)
 5. [PKGs I Made](https://github.com/HappyZ/dpt-tools/wiki/PKGs-I-Made)
 6. [The Unroot Guide](https://github.com/HappyZ/dpt-tools/wiki/The-Unroot-Guide)
+7. [Resolving issue when DPA cannot find DPT to pair (Windows)](https://github.com/HappyZ/dpt-tools/wiki/Resolving-Pairing-Issue-DPA)
 
 # For advanced tech savvy
 
