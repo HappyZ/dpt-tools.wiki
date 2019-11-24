@@ -16,7 +16,7 @@ Note: always make a backup of all your documents before you update. Also, if you
 
 ## Method 1: Official Update (Upgrade Only)
 
-You can do the official update if you are updating to `1.6.02.06240` or lower version (07/30/2019). Notice you can only do this exactly **ONCE**, and after doing it, your version number will stick to whichever version you updated to.
+You can do the official update if you are updating to `1.6.03.09261` or lower version (11/23/2019). Notice you can only do this exactly **ONCE**, and after doing it, your version number will stick to whichever version you updated to.
 
 If you try to do this the 2nd time, it will not flash and will fail. 
 
