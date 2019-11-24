@@ -6,7 +6,7 @@ If you already hacked the system, but want to upgrade, please use [this guide](h
 
 ## Versions
 
-It works on any DPT-RP1s or DPT-CP1s with version number `1.6.02.06240` or below as of 07/19/2019.
+It works on any DPT-RP1s or DPT-CP1s with version number `1.6.03.09261` or below as of 07/19/2019.
 
 # Requirements
 
@@ -89,6 +89,7 @@ Download corresponding PKG for your system version:
 * `1.4.02.09061` (for CP1) [download](https://github.com/HappyZ/dpt-tools/blob/6e8e30c0062ac51410caa9ddf5adb959d84ab038/fw_updater_packer_unpacker/pkg_example/flashable_mod_boot_img_no_mass_storage_cp1/FwUpdater.pkg)
 * `1.6.00.15110` (for both RP1 & CP1) ~download~ (official PKG has bugs, removed)
 * `1.6.02.06240` (for both RP1 & CP1) [download](https://github.com/HappyZ/dpt-tools/blob/3b144d2997136531c71c5619bc0209701c94e550/fw_updater_packer_unpacker/pkg_example/flashable_mod_boot_img_1.6.02.06240/FwUpdater.pkg) 07/30/2019 released earlier than expected, ta-da!
+* `1.6.03.09261` (for both RP1 & CP1) [download](https://github.com/HappyZ/dpt-tools/blob/f8f80741ab16f4291092172d0ae4fe888cf1f2c5/fw_updater_packer_unpacker/pkg_example/flashable_mod_boot_img_1.6.03.09261/FwUpdater.pkg) 11/23/2019
 
 If not found, request it in [Issues](https://github.com/HappyZ/dpt-tools/issues) and wait for your modifications out. Don't proceed with a different version.
 
