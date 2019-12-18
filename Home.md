@@ -35,7 +35,3 @@ We open the gate for freedom others deserve, and we deserve to shine :)
 ## PayPal
 
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=zhuyanzi@gmail.com&item_name=A+Cup+Of+Coffee&item_number=Thank+You&currency_code=USD)
-
-## WeChat
-
-<img src="https://user-images.githubusercontent.com/4674090/53970570-a6550900-40c0-11e9-8e30-542811966e19.png" width=320/>
