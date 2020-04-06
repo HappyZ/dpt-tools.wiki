@@ -124,7 +124,7 @@ To validate, in your computer, quit `dpt-tool` and in terminal run `adb devices`
 
 ### 0x4 Obtain Android Root Access (Optional, Subject to Change)
 
-This is not dependent on step 0x3.
+This does not depend on step 0x3.
 
 Download `FwUpdater.pkg` from this [example](https://github.com/HappyZ/dpt-tools/blob/master/fw_updater_packer_unpacker/pkg_example/flashable_supersu/).
 
