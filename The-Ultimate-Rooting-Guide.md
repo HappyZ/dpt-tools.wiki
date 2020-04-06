@@ -6,7 +6,7 @@ If you already hacked the system, but want to upgrade, please use [this guide](h
 
 ## Versions
 
-It works on any DPT-RP1s or DPT-CP1s with version number `1.6.03.09261` or below as of 11/23/2019 (no diagnosis mode bug fix in this update).
+It works on any DPT-RP1s or DPT-CP1s with version number `1.6.50.14130` or below as of 04/05/2020 (no diagnosis mode bug fix in this update).
 
 NOTE: They may have already patched the diagnosis mode script bug for new devices manufactured after Sept. 2019 . (reported [in this issue](https://github.com/HappyZ/dpt-tools/issues/141)).
 
