@@ -27,5 +27,6 @@ These are the official PKGs except I disabled the version check so you can flash
 3. ~Official CP1/RP1 v1.6.00.15110 from mega.nz~ (official PKG has bugs, no longer provided)
 4. [Official CP1/RP1 v1.6.02.06240](https://mega.nz/#F!CfwVQYTQ!3rEmLucFKgV-opH7LAHwJA) from mega.nz
 5. [Official CP1/RP1 v1.6.03.09261](https://mega.nz/#F!zKR2gYLC!8nxpdFNWbZ-sQnBnbaKKYA) from mega.nz
+6. [Official CP1/RP1 v1.6.50.14130](https://mega.nz/folder/WGgSGSoY#ScSQg1l-uTGaE1Ntp-irdQ) from mega.nz
 
 To recover to the official image, if you cannot boot into normal system and use `fw`, then follow [issue #31](https://github.com/HappyZ/dpt-tools/issues/31). Note: when it asks for if you offer the sparse image, say `yes` if you get the `system.img` from the official PKG!! Multiple people brick their device by saying `no`.
