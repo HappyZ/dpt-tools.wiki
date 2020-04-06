@@ -25,9 +25,10 @@ adb shell chown system:system /data/system/ExtMgr.db
 adb shell chmod 0660 /data/system/ExtMgr.db
 adb shell chown system:system /data/system/ExtMgr.db-journal
 adb shell chmod 0600 /data/system/ExtMgr.db-journal
+adb reboot
 ```
 
-Then reboot the device.
+The device is then rebooted.
 
 It will ask you which Launcher to choose by default, select the original `DPLauncher` (first one) is highly recommended to avoid behavior changes. It is NOT recommended to select the E-Ink-Launcher as the default one.
 
