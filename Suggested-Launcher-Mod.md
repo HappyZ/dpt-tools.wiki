@@ -5,7 +5,7 @@ Download this [launcher app](https://github.com/Modificator/E-Ink-Launcher/relea
 Install via `adb` (below is just an example):
 
 ```
-adb install -r E-Ink-Launcher_0.1.4.apk
+adb install -r E-Ink-Launcher_0.1.6.apk
 ```
 
 # Modify the Default DPLauncher
