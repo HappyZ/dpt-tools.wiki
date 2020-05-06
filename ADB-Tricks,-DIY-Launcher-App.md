@@ -90,7 +90,7 @@ The content is the laid out the same way as for /etc/dp_extensions and the db sc
 The ExtMgr.db database is an sqlite database that contains 3 tables of interest:
 ```
 app_table
-name          type         verion install_path
+name type version install_path
 "DPTTemplate"	"System"	"2"	"/data/dp_extensions/DPTTemplate"
 ```
 
