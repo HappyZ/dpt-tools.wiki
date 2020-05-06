@@ -76,6 +76,43 @@ mv ExtMgr.db-journal ExtMgr.db-journal_bak
 ```
 6. Reboot
 
+### Further analysis
+It turns out that the previous Launcher analysis, while correct, is incomplete: there is a way to install "Extensions" (Sony name for apks you can see in the launcher) without remounting /system and without restarting/deleting the db
+
+## User-space extensions
+First, the official AppLauncher will scan two search paths:
+- /etc/dp_extensions for system apps
+- /data/dp_extensions for user apps (but not created initially)
+
+The content is the laid out the same way as for /etc/dp_extensions and the db scan happens at the same time. This is however writeable by default and does not require a remount.
+
+## Database edition
+The ExtMgr.db database is an sqlite database that contains 3 tables of interest:
+```
+app_table
+name          type         verion install_path
+"DPTTemplate"	"System"	"2"	"/data/dp_extensions/DPTTemplate"
+```
+
+```
+launcher_entry_table
+id app_name name category uri string_id icon_path sort_order
+"55ed32e52eb51ee0e755afdc122c33f8ffb9ac0eb4fde80b00f76d144c3e2e63"	"DPTTemplate"	"DPTTemplate"	"Launcher"	"intent:#Intent;component=intent;action=action ;end"	"STR_ICONMENU_1001"	"/data/dp_extensions/DPTTemplate/ic_homemenu_dpttemplate.png"	"1"
+```
+
+```
+string_table
+entry_id locale_string string_value
+"55ed32e52eb51ee0e755afdc122c33f8ffb9ac0eb4fde80b00f76d144c3e2e63"	"zh_CN"	"DPTTemplate"
+"55ed32e52eb51ee0e755afdc122c33f8ffb9ac0eb4fde80b00f76d144c3e2e63"	"ja"	"DPTTemplate"
+"55ed32e52eb51ee0e755afdc122c33f8ffb9ac0eb4fde80b00f76d144c3e2e63"	"en"	"DPTTemplate"
+```
+
+I copied only the rows for a custom apk I made. It is somewhat trivial to automatically create / delete these rows to install / uninstall apks. The main difficulty is to generate the application id (here 55ed32e52eb51ee0e755afdc122c33f8ffb9ac0eb4fde80b00f76d144c3e2e63): it is simply a SHA256 of the app_name, name and 
+category columns.
+
+At the very least, a wannabe tool programmer could uninstall apps by also removing rows from these tables, while installing apps does not seem to break the Launcher.
+
 ### Guide to use Taobao PKG
 
 (FYI, I personally prefer a clean system with changes I know, over using their PKGs with unknown changes.)
