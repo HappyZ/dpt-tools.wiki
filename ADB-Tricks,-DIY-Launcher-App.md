@@ -84,7 +84,7 @@ First, the official AppLauncher will scan two search paths:
 - /etc/dp_extensions for system apps
 - /data/dp_extensions for user apps (but not created initially)
 
-The content is the laid out the same way as for /etc/dp_extensions and the db scan happens at the same time. This is however writeable by default and does not require a remount.
+The content is laid out the same way as for /etc/dp_extensions and the db scan happens at the same time. This is however writeable by default and does not require a remount.
 
 ### Database edition
 The ExtMgr.db database is an sqlite database that contains 3 tables of interest:
