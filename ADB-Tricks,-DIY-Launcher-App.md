@@ -76,17 +76,17 @@ mv ExtMgr.db-journal ExtMgr.db-journal_bak
 ```
 6. Reboot
 
-### Further analysis
+## Further analysis
 It turns out that the previous Launcher analysis, while correct, is incomplete: there is a way to install "Extensions" (Sony name for apks you can see in the launcher) without remounting /system and without restarting/deleting the db
 
-## User-space extensions
+### User-space extensions
 First, the official AppLauncher will scan two search paths:
 - /etc/dp_extensions for system apps
 - /data/dp_extensions for user apps (but not created initially)
 
 The content is the laid out the same way as for /etc/dp_extensions and the db scan happens at the same time. This is however writeable by default and does not require a remount.
 
-## Database edition
+### Database edition
 The ExtMgr.db database is an sqlite database that contains 3 tables of interest:
 ```
 app_table
